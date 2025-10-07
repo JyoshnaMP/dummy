@@ -1,0 +1,14 @@
+ [
+  {
+    "id": "1",
+    "name": "Bella",
+    "type": "Dog",
+    "image": "https://example.com/dog1.jpg"
+  },
+  {
+    "id": "2",
+    "name": "Luna",
+    "type": "Cat",
+    "image": "https://example.com/cat1.jpg"
+  }
+]
